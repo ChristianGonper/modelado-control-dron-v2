@@ -7,24 +7,24 @@ from typing import Any, Generator
 import matplotlib as mpl
 import matplotlib.pyplot as plt
 
-# Professional color palette (Okabe-Ito inspired, colorblind friendly)
+# Unified scientific palette aligned with TFG_Memoria_Typst/template/palette.typ
 COLORS = {
-    "real": "#0072B2",        # State/real trajectory (Blue)
-    "reference": "#4D4D4D",   # Reference trajectory (Dark Grey)
-    "pid": "#0072B2",         # PID controller (Blue)
-    "mlp": "#E69F00",         # MLP network (Orange)
-    "gru": "#009E73",         # GRU network (Teal/Green)
-    "lstm": "#D55E00",        # LSTM network (Vermilion)
-    "failure": "#CC3311",     # Failure/saturation/clipping (Red)
-    "start": "#009E73",       # Start point marker (Teal/Green)
-    "secondary": "#999999",   # Secondary/info/oracle (Light Grey)
+    "real": "#2563EB",        # State/real trajectory (Outer-loop Blue)
+    "reference": "#334155",   # Reference trajectory (Plant Slate)
+    "pid": "#0369A1",         # PD controller (Steel Blue)
+    "mlp": "#7C3AED",         # MLP network (Violet)
+    "gru": "#0D9488",         # GRU network (Teal)
+    "lstm": "#D97706",        # LSTM network (Amber)
+    "failure": "#B91C1C",     # Failure/saturation/clipping (Muted Red)
+    "start": "#15803D",       # Start point marker (Muted Green)
+    "secondary": "#64748B",   # Secondary/info/oracle (Muted Slate)
 }
 
 FAMILY_COLORS = {
-    "hold": "#0072B2",
-    "circle": "#56B4E9",
-    "lissajous": "#009E73",
-    "waypoint": "#D55E00",
+    "hold": "#0369A1",
+    "circle": "#2563EB",
+    "lissajous": "#0D9488",
+    "waypoint": "#D97706",
 }
 
 # Mapping from controller identifier to styling details (color, label, line_style)
